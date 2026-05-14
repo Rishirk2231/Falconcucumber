@@ -1,0 +1,13 @@
+14-05-2026 13:45:14 [main] INFO  stepDefinitions.Loginpage - Browser launched
+14-05-2026 13:45:15 [main] INFO  stepDefinitions.Loginpage - Username entered
+14-05-2026 13:45:15 [main] INFO  stepDefinitions.Loginpage - Password entered
+14-05-2026 13:45:15 [main] INFO  stepDefinitions.Loginpage - Submit button clicked
+14-05-2026 13:45:15 [main] INFO  stepDefinitions.Loginpage - Login successful
+14-05-2026 13:45:15 [main] INFO  stepDefinitions.Loginpage - Comes to product page
+14-05-2026 13:45:18 [main] INFO  stepDefinitions.Loginpage - 4 products added
+14-05-2026 13:45:18 [main] INFO  stepDefinitions.Loginpage - 4 products added
+14-05-2026 13:45:18 [main] INFO  stepDefinitions.Loginpage - 4 products added
+14-05-2026 13:45:18 [main] INFO  stepDefinitions.Loginpage - 4 products added
+14-05-2026 13:45:18 [main] INFO  stepDefinitions.Loginpage - Redirected to cart page
+14-05-2026 13:45:19 [main] INFO  stepDefinitions.Loginpage - Count all products prize
+14-05-2026 13:45:19 [main] ERROR stepDefinitions.Loginpage - Products didn't count all products
